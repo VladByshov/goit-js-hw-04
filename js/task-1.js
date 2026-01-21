@@ -3,7 +3,7 @@ function isEnoughCapacity(products, containerSize) {
     for (const param in products) {
         sum += products[param];
     }
-    return sum < containerSize;
+    return sum <= containerSize;
 }
 
 console.log(
